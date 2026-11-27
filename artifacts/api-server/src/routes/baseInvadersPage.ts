@@ -261,7 +261,7 @@ const adminSection = `<section class="bi-admin" id="bi-admin" aria-label="Aprova
 export function renderBaseInvadersPage(session: CommunitySession | null): string {
   const html = String.raw`<!doctype html><html lang="pt-BR"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Guerra Fria Invaders: inscrição por trio fechado ou aleatória para quem não tem equipe. Sorteio de trios no dia do evento. Grátis."><title>Guerra Fria Invaders | Guerra Fria Rust</title>
 <style>
-:root{color-scheme:dark;font-family:Inter,Arial,Helvetica,sans-serif;background:#07090b;color:#f3f5f3}*{box-sizing:border-box}body{margin:0;background:#07090b;color:#f2f3f1}a{color:inherit}.bi-wrap{width:min(1180px,calc(100% - 36px));margin:auto}.bi-hero{position:relative;overflow:hidden;border-bottom:1px solid #2b3335;background:radial-gradient(circle at 80% 20%,#62431955,transparent 35%),linear-gradient(140deg,#171b1a,#090d0e 64%)}.bi-hero:before{content:"";position:absolute;inset:0;opacity:.09;background:repeating-linear-gradient(115deg,transparent 0 80px,#f8b331 81px,transparent 82px)}.bi-hero .bi-wrap{position:relative;padding:88px 0 78px}.eyebrow{font-size:11px;color:#ffca57;font-weight:900;letter-spacing:.2em}.bi-hero h1{font-size:clamp(57px,10vw,120px);line-height:.85;letter-spacing:-.07em;margin:22px 0 25px;font-weight:1000}.bi-hero h1 em{font-style:normal;color:#ffc44c}.bi-hero p{max-width:680px;font-size:18px;line-height:1.65;color:#b7c1c3}.bi-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}.bi-actions a,.bi-login a{display:inline-flex;padding:16px 23px;background:#f4b738;color:#10100b;font-size:12px;font-weight:950;letter-spacing:.06em;text-decoration:none;border-radius:7px}.bi-actions a.outline{background:transparent;border:1px solid #56605b;color:#f2f3ee}.bi-details{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:42px}.bi-detail{padding:20px;border:1px solid #3f4134;background:#141713c9;border-radius:9px}.bi-detail b{display:block;font-size:25px}.bi-detail small{display:block;color:#9da49a;margin-top:7px;text-transform:uppercase;font-size:10px;letter-spacing:.1em}.bi-content{padding:66px 0 80px}.bi-content h2{font-size:clamp(28px,4vw,43px);margin:8px 0 14px;letter-spacing:-.035em}.lead{font-size:16px;line-height:1.7;color:#b2bbbc;max-width:850px}.phases{display:grid;grid-template-columns:repeat(3,1fr);gap:15px;margin-top:27px}.phase{padding:28px;background:linear-gradient(160deg,#192022,#101516);border:1px solid #303c3d;border-radius:11px}.phase span{color:#ebb85b;font-size:11px;letter-spacing:.13em;font-weight:900}.phase strong{display:block;font-size:25px;margin:15px 0 8px}.phase p{color:#b1babb;font-size:14px;line-height:1.65}.phase i{font-style:normal;color:#ffc24a;font-weight:900}.bi-rules{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:55px}.rulesbox{padding:28px;background:#101516;border:1px solid #263032;border-radius:11px}.rulesbox h3{font-size:21px;margin:0 0 18px}.rulesbox li{margin:12px 0;color:#bbc4c4;line-height:1.55}.bi-registration{margin-top:65px;scroll-margin-top:100px;background:linear-gradient(140deg,#161c19,#101416);border:1px solid #a47834;border-radius:14px;padding:clamp(22px,4vw,43px);box-shadow:0 15px 65px #0004}.bi-form-heading{display:flex;justify-content:space-between;gap:20px;align-items:flex-start}.bi-form-heading p,.bi-login p{color:#b0b8b6;line-height:1.65;max-width:680px}.free{border:1px solid #467956;background:#173322;color:#a0f0b1;padding:11px 14px;font-size:13px;border-radius:6px}.bi-form{margin-top:20px}.bi-form label{display:block;font-size:12px;font-weight:800;color:#dde5e0}.bi-form input:not([type=checkbox]):not([type=radio]){display:block;width:100%;margin-top:9px;padding:15px;background:#090d0e;border:1px solid #384541;border-radius:7px;color:#fff;font-size:14px;outline:none}.bi-form input:focus{border-color:#eeb64c}.players{display:grid;grid-template-columns:repeat(3,1fr);gap:13px;margin:22px 0}.player{padding:19px;background:#0b1111;border:1px solid #313d3c;border-radius:8px}.player strong{display:block;margin-bottom:21px}.player strong span{color:#f1ba4f}.player label+label{margin-top:16px}.agreement{display:flex!important;align-items:flex-start;gap:12px;line-height:1.6;max-width:830px;margin:24px 0;color:#c2cbca!important}.agreement input{width:18px;height:18px;accent-color:#f3b737;flex:0 0 18px;margin-top:2px}.bi-form button,.adminTeams button{padding:17px 24px;background:#f0b63f;color:#14110c;border:0;border-radius:7px;font-weight:950;font-size:12px;cursor:pointer}.bi-form button:disabled{opacity:.55;cursor:default}.bi-msg{min-height:22px;font-size:14px}.bi-login a{margin:12px 0;max-width:100%}.bi-login small{display:block;color:#8f9e9d;margin-top:13px}.adminTeams{padding:24px;margin-top:45px;border:1px solid #34443f;border-radius:10px}.adminTeams p{padding:12px;border-bottom:1px solid #263432;overflow-wrap:anywhere;font-size:13px}.bi-footer{text-align:center;border-top:1px solid #26302c;padding:28px;color:#8d9899;font-size:12px}.bi-footer b{color:#f6bd4e}
+:root{color-scheme:dark;font-family:Inter,Arial,Helvetica,sans-serif;background:#07090b;color:#f3f5f3}*{box-sizing:border-box}body{margin:0;background:#07090b;color:#f2f3f1}a{color:inherit}.bi-wrap{width:min(1180px,calc(100% - 36px));margin:auto}.bi-hero{position:relative;overflow:hidden;border-bottom:1px solid #2b3335;background:radial-gradient(circle at 80% 20%,#62431955,transparent 35%),linear-gradient(140deg,#171b1a,#090d0e 64%)}.bi-hero:before{content:"";position:absolute;inset:0;opacity:.09;background:repeating-linear-gradient(115deg,transparent 0 80px,#f8b331 81px,transparent 82px)}.bi-hero .bi-wrap{position:relative;padding:88px 0 78px}.eyebrow{font-size:11px;color:#ffca57;font-weight:900;letter-spacing:.2em}.bi-hero h1{font-size:clamp(57px,10vw,120px);line-height:.85;letter-spacing:-.07em;margin:22px 0 25px;font-weight:1000}.bi-hero h1 em{font-style:normal;color:#ffc44c}.bi-hero p{max-width:680px;font-size:18px;line-height:1.65;color:#b7c1c3}.bi-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}.bi-actions a,.bi-login a{display:inline-flex;padding:16px 23px;background:#f4b738;color:#10100b;font-size:12px;font-weight:950;letter-spacing:.06em;text-decoration:none;border-radius:7px}.bi-actions a.outline{background:transparent;border:1px solid #56605b;color:#f2f3ee}.bi-details{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:42px}.bi-detail{padding:20px;border:1px solid #3f4134;background:#141713c9;border-radius:9px}.bi-detail b{display:block;font-size:25px}.bi-detail small{display:block;color:#9da49a;margin-top:7px;text-transform:uppercase;font-size:10px;letter-spacing:.1em}.bi-content{padding:66px 0 80px}.bi-content h2{font-size:clamp(28px,4vw,43px);margin:8px 0 14px;letter-spacing:-.035em}.lead{font-size:16px;line-height:1.7;color:#b2bbbc;max-width:850px}.phases{display:grid;grid-template-columns:repeat(3,1fr);gap:15px;margin-top:27px}.phase{padding:28px;background:linear-gradient(160deg,#192022,#101516);border:1px solid #303c3d;border-radius:11px}.phase span{color:#ebb85b;font-size:11px;letter-spacing:.13em;font-weight:900}.phase strong{display:block;font-size:25px;margin:15px 0 8px}.phase p{color:#b1babb;font-size:14px;line-height:1.65}.phase i{font-style:normal;color:#ffc24a;font-weight:900}.bi-rules{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:55px}.rulesbox{padding:28px;background:#101516;border:1px solid #263032;border-radius:11px}.rulesbox h3{font-size:21px;margin:0 0 18px}.rulesbox li{margin:12px 0;color:#bbc4c4;line-height:1.55}.bi-full-rules{align-items:start}.bi-rules-title{grid-column:1/-1;margin:0;color:#f1c250;font-size:clamp(24px,3vw,34px)}.rulesbox h4{margin:22px 0 8px;color:#f3c65b;font-size:14px;letter-spacing:.04em}.bi-rule-paragraph,.bi-rule-item{margin:10px 0;color:#bbc4c4;line-height:1.65}.bi-rule-item{padding-left:3px}.rulesbox h4+.bi-rule-item{margin-top:8px}.bi-registration{margin-top:65px;scroll-margin-top:100px;background:linear-gradient(140deg,#161c19,#101416);border:1px solid #a47834;border-radius:14px;padding:clamp(22px,4vw,43px);box-shadow:0 15px 65px #0004}.bi-form-heading{display:flex;justify-content:space-between;gap:20px;align-items:flex-start}.bi-form-heading p,.bi-login p{color:#b0b8b6;line-height:1.65;max-width:680px}.free{border:1px solid #467956;background:#173322;color:#a0f0b1;padding:11px 14px;font-size:13px;border-radius:6px}.bi-form{margin-top:20px}.bi-form label{display:block;font-size:12px;font-weight:800;color:#dde5e0}.bi-form input:not([type=checkbox]):not([type=radio]){display:block;width:100%;margin-top:9px;padding:15px;background:#090d0e;border:1px solid #384541;border-radius:7px;color:#fff;font-size:14px;outline:none}.bi-form input:focus{border-color:#eeb64c}.players{display:grid;grid-template-columns:repeat(3,1fr);gap:13px;margin:22px 0}.player{padding:19px;background:#0b1111;border:1px solid #313d3c;border-radius:8px}.player strong{display:block;margin-bottom:21px}.player strong span{color:#f1ba4f}.player label+label{margin-top:16px}.agreement{display:flex!important;align-items:flex-start;gap:12px;line-height:1.6;max-width:830px;margin:24px 0;color:#c2cbca!important}.agreement input{width:18px;height:18px;accent-color:#f3b737;flex:0 0 18px;margin-top:2px}.bi-form button,.adminTeams button{padding:17px 24px;background:#f0b63f;color:#14110c;border:0;border-radius:7px;font-weight:950;font-size:12px;cursor:pointer}.bi-form button:disabled{opacity:.55;cursor:default}.bi-msg{min-height:22px;font-size:14px}.bi-login a{margin:12px 0;max-width:100%}.bi-login small{display:block;color:#8f9e9d;margin-top:13px}.adminTeams{padding:24px;margin-top:45px;border:1px solid #34443f;border-radius:10px}.adminTeams p{padding:12px;border-bottom:1px solid #263432;overflow-wrap:anywhere;font-size:13px}.bi-footer{text-align:center;border-top:1px solid #26302c;padding:28px;color:#8d9899;font-size:12px}.bi-footer b{color:#f6bd4e}
 .bi-choices{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:0 0 24px}.bi-choice{display:flex!important;gap:12px;align-items:flex-start;padding:18px;border:1px solid #414941;border-radius:9px;background:#0b1110;cursor:pointer}.bi-choice:has(input:checked){border-color:#f0b63f;background:#232416}.bi-choice input{margin:2px 0 0;accent-color:#f0b63f;flex:0 0 auto}.bi-choice strong{display:block;color:#f3c65b;font-size:14px}.bi-choice small{display:block;font-weight:400;color:#bac5c0;margin-top:7px;font-size:12px;line-height:1.5}.bi-mode-panel{border:0;min-width:0;padding:0;margin:0}.bi-mode-panel[hidden]{display:none!important}.bi-random-notice{line-height:1.7;background:#151c19;color:#c9d3cf;padding:17px;border:1px solid #35443d;border-radius:8px}.bi-solo-fields{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:23px}.bi-signup-info{margin-top:55px}.bi-confirm-link{display:inline-block;margin-top:7px;color:#f7c65e;font-size:12px;font-weight:900}
 .bi-count-line{display:inline-flex;align-items:center;gap:10px;margin:22px 0 0;padding:10px 16px;border:1px solid #6b5420;border-radius:999px;background:#17140b;color:#ffd478;font-weight:800;font-size:13px;letter-spacing:.02em}.bi-count-line:empty{display:none}.bi-count-line:not(:empty)::before{content:"";width:8px;height:8px;border-radius:50%;background:#4fe38a;box-shadow:0 0 12px #4fe38a}
 @media(max-width:800px){.bi-choices,.bi-solo-fields{grid-template-columns:1fr}.bi-hero .bi-wrap{padding:60px 0}.bi-hero p{font-size:15px}.bi-details,.phases,.players,.bi-rules{grid-template-columns:1fr}.bi-details{gap:8px}.bi-detail{padding:16px}.bi-content{padding:40px 0}.bi-registration{margin-top:40px}.bi-form-heading{flex-direction:column}.bi-hero h1{font-size:clamp(56px,14vw,94px)}}
@@ -269,28 +269,122 @@ export function renderBaseInvadersPage(session: CommunitySession | null): string
 <header class="bi-hero"><div class="bi-wrap"><span class="eyebrow">GUERRA FRIA RUST • EVENTO ESPECIAL</span><h1>BASE<br><em>INVADERS.</em></h1><p>Construa sua fortaleza. Domine o PvP. Invada seus adversários. Em cinco horas de competição, equipes de até três jogadores disputam a vitória.</p><div class="bi-actions"><a href="#inscricao">INSCREVA-SE GRÁTIS ↗</a><a class="outline" href="#regras">CONHECER AS REGRAS</a></div><div class="bi-details"><div class="bi-detail"><b>SÁBADO</b><small>Data e horário a definir</small></div><div class="bi-detail"><b>5 HORAS</b><small>Duração do evento</small></div><div class="bi-detail"><b>DUOS E TRIOS • GRÁTIS</b><small>Equipes de até 3 jogadores</small></div></div><p class="bi-count-line" id="bi-count-line">Contando inscrições...</p></div></header>
 <main class="bi-wrap bi-content"><section><span class="eyebrow">O DESAFIO</span><h2>Como funciona o Guerra Fria Invaders?</h2><p class="lead">No Guerra Fria Invaders, equipes de até três jogadores constroem uma base, disputam objetivos e enfrentam adversários em três fases. Proteja o TC da sua equipe: a sobrevivência e os pontos conquistados definem a classificação.</p></section>
 <section id="fases" style="margin-top:45px"><span class="eyebrow">UMA PARTIDA • TRÊS FASES</span><h2>O cronograma de 5 horas</h2><div class="phases"><article class="phase"><span>FASE 01 • 90 MIN</span><strong>Build</strong><p>Hora de coletar recursos, escolher a localização e construir sua base. <i>Sem PvP e sem raids.</i></p></article><article class="phase"><span>FASE 02 • 90 MIN</span><strong>Attack</strong><p>O combate entre equipes começa. Dispute recursos, abates e objetivos. <i>PvP liberado, raids bloqueadas.</i></p></article><article class="phase"><span>FASE 03 • 120 MIN</span><strong>Raid</strong><p>Vale tudo dentro do regulamento: ataque bases inimigas e proteja seu TC. <i>PvP e raids liberadas.</i></p></article></div><p class="lead" style="font-size:13px;margin-top:15px">As três fases totalizam cinco horas. A organização divulgará a data, o horário e a tabela de pontuação antes do evento.</p></section>
-<section class="bi-rules" id="regras">
-<div class="rulesbox"><h3>Inscrição, equipes e entrada</h3><ul>
-<li>Você pode inscrever um trio, um duo ou participar sem equipe. Cada equipe tem no máximo três jogadores; inscritos sem equipe completam primeiro as equipes incompletas no início do evento.</li>
-<li>O evento comporta até 33 equipes. Depois que a partida começar, a entrada de novos jogadores fica bloqueada. Faça a inscrição e esteja no servidor antes do início.</li>
-<li>As inscrições são gratuitas. A inscrição no site não garante vaga depois do limite de equipes.</li>
-</ul></div>
-<div class="rulesbox"><h3>As três fases</h3><ul>
-<li><strong>Build • 90 minutos:</strong> reúna recursos e construa sua base. Não há PvP nem invasões. A proteção da base permite a entrada apenas dos membros da equipe. Não há eliminação de equipes nesta fase.</li>
-<li><strong>Attack • 90 minutos:</strong> o PvP fica liberado para disputar abates e objetivos; invasões continuam bloqueadas. Equipes não são eliminadas nesta fase.</li>
-<li><strong>Raid • 120 minutos:</strong> PvP e invasões ficam liberados. O TC precisa estar colocado antes desta fase; não é permitido colocar um novo TC durante a Raid.</li>
-</ul></div>
-<div class="rulesbox"><h3>Base, TC e defesa</h3><ul>
-<li>Cada equipe pode manter uma base principal. A proteção de entrada termina quando a fase Build acaba.</li>
-<li>Uma equipe só pode ser eliminada na fase Raid, quando seu TC for destruído. TC destruído durante Build ou Attack não elimina a equipe.</li>
-<li>Se o evento terminar com o TC da equipe intacto, ela recebe a pontuação de defesa prevista para o encerramento.</li>
-</ul></div>
-<div class="rulesbox"><h3>Pontuação e conduta</h3><ul>
-<li>Abates e objetivos pontuam conforme a tabela que a organização divulgar antes do evento.</li>
-<li>Escolha entre carregar a mochila ou a bandeira; não é permitido levar as duas ao mesmo tempo.</li>
-<li>É proibido usar cheats, scripts, explorar bugs ou fazer alianças entre equipes. Respeite as fases e as orientações da administração.</li>
-<li>A última equipe sobrevivente vence. Se mais de uma equipe sobreviver ao fim, a pontuação define a classificação.</li>
-</ul></div>
+<section class="bi-rules bi-full-rules" id="regras">
+<h2 class="bi-rules-title">📜 REGRAS OFICIAIS — GUERRA FRIA INVADERS</h2>
+<article class="rulesbox"><h3>1. CONHECIMENTO DAS REGRAS</h3>
+<p class="bi-rule-paragraph">Todos os participantes devem ler e conhecer as regras antes de participar.</p>
+<p class="bi-rule-paragraph">Não conhecer as regras não impede a aplicação de punições ou a desclassificação da equipe.</p>
+<p class="bi-rule-paragraph">Caso encontre algum problema durante o evento, comunique à administração.</p>
+</article>
+<article class="rulesbox"><h3>2. EQUIPES</h3>
+<p class="bi-rule-item">• Cada equipe poderá ter até 3 jogadores.</p>
+<p class="bi-rule-item">• O evento poderá receber até 50 equipes.</p>
+<p class="bi-rule-item">• Para entrar no servidor, o jogador precisa estar cadastrado e autorizado.</p>
+<p class="bi-rule-item">• As equipes são organizadas pelo sistema do evento.</p>
+<p class="bi-rule-item">• Não é permitido criar, alterar ou desfazer equipes por conta própria.</p>
+<p class="bi-rule-item">• Jogadores avulsos poderão completar equipes com vagas ou formar equipes aleatórias.</p>
+</article>
+<article class="rulesbox"><h3>3. JOGO LIMPO</h3>
+<p class="bi-rule-paragraph">É proibido:</p>
+<p class="bi-rule-item">• Usar cheats, scripts ou programas que concedam vantagens indevidas.</p>
+<p class="bi-rule-item">• Explorar bugs ou falhas do mapa, dos plugins ou das mecânicas do servidor.</p>
+<p class="bi-rule-item">• Usar contas alternativas para contornar regras, punições ou eliminações.</p>
+<p class="bi-rule-item">• Manipular o resultado do evento.</p>
+<p class="bi-rule-item">• Tentar burlar os limites de construção, itens ou equipes.</p>
+<p class="bi-rule-item">• Ofender, ameaçar ou desrespeitar outros participantes.</p>
+<p class="bi-rule-paragraph">Aproveitar-se de bugs pode resultar na desclassificação da equipe.</p>
+</article>
+<article class="rulesbox"><h3>4. FASES E COMBATE</h3>
+<p class="bi-rule-paragraph">O evento possui três fases: Builder, PvP e Raid.</p>
+<p class="bi-rule-paragraph">🔨 BUILDER</p>
+<p class="bi-rule-paragraph">Os jogadores podem farmar e construir. O PvP e o dano às bases ficam desativados.</p>
+<p class="bi-rule-paragraph">⚔️ PVP</p>
+<p class="bi-rule-paragraph">Os jogadores podem lutar entre si. As bases continuam protegidas.</p>
+<p class="bi-rule-paragraph">🚀 RAID</p>
+<p class="bi-rule-paragraph">O PvP e os ataques às bases ficam liberados.</p>
+<p class="bi-rule-paragraph">É proibido tentar contornar as proteções antes da fase de Raid.</p>
+</article>
+<article class="rulesbox"><h3>5. ARMÁRIO PRINCIPAL</h3>
+<p class="bi-rule-item">• Cada equipe poderá ter somente 1 armário de construção.</p>
+<p class="bi-rule-item">• O armário colocado pela equipe será o armário principal.</p>
+<p class="bi-rule-item">• A área da base principal aparecerá no mapa com uma auréola azul e o nome da equipe.</p>
+<p class="bi-rule-item">• Depois que a equipe colocar seu armário, não será permitido colocar outro.</p>
+<p class="bi-rule-item">• Se o armário principal for destruído durante a fase de Raid, a equipe será eliminada.</p>
+<p class="bi-rule-item">• Os jogadores eliminados serão removidos do servidor e não poderão retornar àquela partida.</p>
+</article>
+<article class="rulesbox"><h3>6. ACESSO AO ARMÁRIO</h3>
+<p class="bi-rule-paragraph">É proibido grifar ou lacrar completamente o armário principal.</p>
+<p class="bi-rule-paragraph">Deve existir uma abertura de acesso por pelo menos uma das seguintes opções:</p>
+<p class="bi-rule-item">• Estrutura de porta simples ou dupla.</p>
+<p class="bi-rule-item">• Janela.</p>
+<p class="bi-rule-item">• Estrutura de escotilha.</p>
+<p class="bi-rule-paragraph">Não é permitido usar paredes, meias paredes ou outras peças para impedir completamente o acesso ao armário.</p>
+</article>
+<article class="rulesbox"><h3>7. CONSTRUÇÃO E DEFESA</h3>
+<p class="bi-rule-item">• É proibido melhorar estruturas para blindado.</p>
+<p class="bi-rule-item">• É proibido colocar portas blindadas.</p>
+<p class="bi-rule-item">• São permitidas até 5 portas de garagem por base.</p>
+<p class="bi-rule-item">• As demais portas permitidas podem ser usadas livremente.</p>
+<p class="bi-rule-item">• É permitida 1 torreta automática e 1 shotgun trap por equipe, dentro da área do armário principal.</p>
+<p class="bi-rule-item">• Durante um raid, estruturas reconstruídas podem começar com vida reduzida e recuperar vida gradualmente.</p>
+</article>
+<article class="rulesbox"><h3>8. BANDEIRAS</h3>
+<p class="bi-rule-item">• Cada bandeira guardada no armário principal vale 20 pontos.</p>
+<p class="bi-rule-item">• Ao retirar uma bandeira do armário, a equipe perde os 20 pontos correspondentes.</p>
+<p class="bi-rule-item">• Bandeiras podem ser encontradas nas caixas dos eventos.</p>
+<p class="bi-rule-item">• Quem estiver carregando uma bandeira poderá ser identificado no mapa.</p>
+<p class="bi-rule-item">• As bandeiras devem ser guardadas no armário principal. Não podem ser guardadas em baús, mochilas ou outros recipientes.</p>
+<p class="bi-rule-item">• É proibido craftar bandeiras.</p>
+</article>
+<article class="rulesbox"><h3>9. ITENS PROIBIDOS</h3>
+<p class="bi-rule-paragraph">Os itens abaixo não podem ser craftados nem utilizados durante o evento. Também é proibido obtê-los por meio de bugs ou falhas.</p>
+<h4>🔫 ARMAS E ACESSÓRIOS</h4>
+<p class="bi-rule-item">• HMLMG e M16A2.</p>
+<p class="bi-rule-item">• Escopeta de cano duplo.</p>
+<p class="bi-rule-item">• Mini Crossbow e Speargun.</p>
+<p class="bi-rule-item">• As cinco variantes de rifle de cristal.</p>
+<p class="bi-rule-item">• Todos os silenciadores.</p>
+<p class="bi-rule-item">• Mira 8x.</p>
+<h4>💥 EXPLOSIVOS E MUNIÇÕES</h4>
+<p class="bi-rule-item">• Satchel Charge.</p>
+<p class="bi-rule-item">• Granada F1, granada de fumaça, flashbang e granada de abelhas.</p>
+<p class="bi-rule-item">• Molotov, Firebomb e bomba de propano.</p>
+<p class="bi-rule-item">• Munição incendiária de rifle e pistola.</p>
+<p class="bi-rule-item">• Foguete incendiário.</p>
+<p class="bi-rule-item">• Scattershot, Pitchfork Bolt, Piercer Bolt e Hammerhead Bolt.</p>
+<h4>🛡️ ARMADURAS</h4>
+<p class="bi-rule-item">• Conjunto Heavy Plate completo.</p>
+<p class="bi-rule-item">• Conjunto balístico completo.</p>
+<p class="bi-rule-item">• Hazmat Plague Doctor.</p>
+<h4>🪤 ARMADILHAS E CONSTRUÇÕES</h4>
+<p class="bi-rule-item">• Mina terrestre, armadilha de urso e espinhos pequenos.</p>
+<p class="bi-rule-item">• Torreta industrial e Shotgun Trap Bar Games.</p>
+<p class="bi-rule-item">• Torre de vigilância e Legacy Wood Shelter.</p>
+<p class="bi-rule-item">• Portão industrial de garagem.</p>
+<p class="bi-rule-item">• Barricadas de sacos de areia.</p>
+<h4>⚡ ENERGIA E EQUIPAMENTOS</h4>
+<p class="bi-rule-item">• Baterias pequena, média e grande.</p>
+<p class="bi-rule-item">• Painel solar grande, turbina eólica, Igniter, gerador de biocombustível e roda d’água.</p>
+<p class="bi-rule-item">• Estação de computador, holofote, detector de metais, algemas, transmissor RF e cilindro duplo de mergulho.</p>
+<h4>🏹 EQUIPAMENTOS DE CERCO, EMBARCAÇÕES E VEÍCULOS</h4>
+<p class="bi-rule-item">• Aríete, catapulta, torre de cerco, balista e morteiro, incluindo suas munições.</p>
+<p class="bi-rule-item">• Itens de construção naval e embarcações, incluindo motores, velas, leme, âncora, canhão, munições e prancha.</p>
+<p class="bi-rule-item">• Carros e chassis de 2, 3 e 4 módulos.</p>
+<h4>📦 OUTROS ITENS</h4>
+<p class="bi-rule-item">• Salvage Workbench e seus upgrades Surplus, Defensive, Prototype, Efficiency e Accelerated.</p>
+<p class="bi-rule-item">• Todos os fogos de artifício.</p>
+<p class="bi-rule-item">• Piñata e calendário do advento.</p>
+<p class="bi-rule-item">• Frigobar Bar Games, alvo de dardos, jukebox, mesa de sinuca, bancos de bar e escultura de pedra.</p>
+<p class="bi-rule-item">• Cercas e portões para animais.</p>
+<p class="bi-rule-item">• Lã, leite, creme, carne bovina, carne ovina, tortas e chás com leite ou creme.</p>
+</article>
+<article class="rulesbox"><h3>10. PENALIDADES</h3>
+<p class="bi-rule-paragraph">O descumprimento das regras poderá resultar em advertência, remoção de itens, expulsão ou desclassificação da equipe, conforme a gravidade.</p>
+</article>
+<article class="rulesbox"><h3>11. CLASSIFICAÇÃO</h3>
+<p class="bi-rule-paragraph">Digite /top no chat para abrir a classificação e consultar os pontos de todas as equipes.</p>
+<p class="bi-rule-paragraph">O placar na tela mostra as três primeiras colocadas, a fase atual e o tempo restante.</p>
+</article>
 </section>
 <section class="bi-signup-info"><span class="eyebrow">DUAS FORMAS DE PARTICIPAR</span><h2>Duo, trio ou inscrição sem equipe</h2><p class="lead">Inscreva um duo, trio ou cadastre-se sozinho. No início do evento, os jogadores sem equipe serão distribuídos entre duos e demais equipes incompletas. As inscrições são gratuitas.</p></section><section class="bi-registration" id="inscricao"><!--REGISTRATION_FORM--></section><!--ADMIN_SECTION-->
 </main><footer class="bi-footer">GUERRA FRIA RUST • <b>GUERRA FRIA INVADERS</b> • EVENTO DA COMUNIDADE</footer>
